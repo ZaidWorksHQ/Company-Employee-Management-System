@@ -1,0 +1,23 @@
+## Company Employee Management System (SQL)
+
+This project is a relational SQL-based Employee Management System designed to manage employee and division data efficiently. The database consists of two interconnected tables—Division and Staff—linked through Primary Key and Foreign Key constraints to maintain data integrity and consistency. The system demonstrates complete CRUD (Create, Read, Update, Delete) operations, employee salary management, and departmental reporting.
+
+The project includes three company divisions and seven employee records as sample data, along with analytical SQL queries for salary aggregation, average salary calculations, employee filtering, and JOIN-based reporting. It showcases practical database concepts such as relational modeling, data validation, constraints, grouping, sorting, and business-oriented reporting.
+
+### Key Features
+
+* Relational database design using SQL
+* Primary Key and Foreign Key constraints
+* Two normalized tables: Division and Staff
+* Complete CRUD operations
+* Salary analytics using SUM() and AVG()
+* Aggregate queries with GROUP BY and HAVING
+* Employee filtering and sorting
+* JOIN-based division-wise employee reports
+* Data integrity through UNIQUE, NOT NULL, and CHECK constraints
+* Scalable architecture that can be extended to support hundreds or thousands of employees, additional divisions, attendance tracking, payroll processing, performance management, and advanced HR analytics
+
+### Technologies Used
+
+* SQL
+* MySQL Database Management System
